@@ -1,0 +1,22 @@
+cluster_id="c-g8hjq"
+cluster_name="harvester-cl"
+controlplane_pool_name="ctrl"
+namespace="vms"
+ctrl_cpu=3
+ctrl_mem=4
+image="image-lrqp9"
+disk_size=40
+network_name="vmnet"
+ssh_user="rancher"
+ssh_key="ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAACAQDFxLg7Iug++YFIC1MopdYl1LdHPNffp4J2/dWDsEueegZuBHt2EAtyPZyPOeBKseq1v6MXPUr83+bcARlITNozcSQXO9JerZPDKJHcLVNhdNjDioUlumPN33Ao9igD5BU/H1f3d9fZvAHRshdFaKDfSBc7/3oK+klJ6llJ3QHp2Fmc7+WCIvwHypkaMO4TE25FMQFimL52Yfw45pIHXhTt/bBPeKourZywulnw1oNK131KGVe5g1bY21YRsaGXGCrSLoepRClOnhwgVpzYVpX62Unnwm3nep2P3Gml9wFX7wV4Bqaz+yerkoSLLrY78Yq6FTn66L7GrJhHaylvNJAVys0IpUYzA5Uc5B0Yf3q6nS5A0ey9JpSlq6JtFTVWRSlkCuzgWUYyZUQcEuFi2f+I8PTiXPFDKgSuzFLvfbF3SbqfGaZKijpHgyABdZqrhhGnTc9zjnpaMsEyg59JDWGJRrBJt8t//na4V3O14URI0x4O/QTY1i9c8fGtYmUzKdeXgvyh5wv+beoys2IosktcfA5kB02M1VSAtqmSny3mbZp2O8TFInCC3rbYiTSYo9So4P5+fH3mZ5p36NOTKqj470Um+Bf7BUXHfcA6hjvxUXqj45st4jyj5qCeZQbdjCRW9TDLgXWpKK+upEV0iS5h64zJFVDg+BY8gp9fhQi/EQ== rancher@stargate"
+password="rancher"
+worker_pool_name="worker"
+worker_cpu=4
+worker_mem=4
+rke2_version="v1.33.4+rke2r1"
+cni="calico"
+rancher_url="https://rancher.work.lan"
+access_token="token-4trsx"
+secret_key="tvvrfflw7ddd5v7rcdnqt6jv2vd79gwq68fv9wkhbh4bcqvqzcnkl7"
+number_controlplane=1
+number_worker=1
